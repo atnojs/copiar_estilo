@@ -14,7 +14,7 @@ if ($apiKey === false || empty($apiKey)) {
 }
 
 // --- MODELO ---
-$model = 'gemini-3-pro-image-preview';
+$model = 'gemini-3.1-flash-image-preview';
 
 // URL del punto de enlace (endpoint) del API de Google AI.
 $apiUrl = "https://generativelanguage.googleapis.com/v1beta/models/{$model}:generateContent?key={$apiKey}";
